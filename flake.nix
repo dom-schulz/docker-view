@@ -15,7 +15,7 @@
           pname = "docker-view";
           inherit version;
           src = self;
-          vendorHash = "sha256-WoeH7CfecFYM6cA/liyYY1vHEUuA6pA2CszljYaoV2k=";
+          vendorHash = "sha256-ibiJ8SI6+vM/NmPunKMmc47GJ5SwU+kHKnI1EToVbzU=";
           subPackages = [ "cmd/dkrv" ];
           env.CGO_ENABLED = 0;
           ldflags = [ "-s" "-w" "-X main.version=${version}" ];
